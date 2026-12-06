@@ -6,7 +6,7 @@ import java.util.List;
 import pu.fmi.modelrent.model.AiModel;
 import pu.fmi.modelrent.model.enums.ModelSize;
 
-/** Каталог с копията на моделите, инсталирани на сървърите във ФМИ. Пази данните в паметта. */
+/** Каталог с копията на моделите, инсталирани на сървърите. Пази данните в паметта. */
 public class ModelRepository {
 
   private final List<AiModel> models = new ArrayList<>();
