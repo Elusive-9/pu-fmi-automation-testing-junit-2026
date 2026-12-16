@@ -1,14 +1,15 @@
 package pu.fmi.modelrent.repository;
 
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-import pu.fmi.modelrent.model.AiModel;
-import pu.fmi.modelrent.model.enums.ModelSize;
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.tuple;
 
-import java.math.BigDecimal;
 import java.util.List;
 
-import static org.assertj.core.api.Assertions.*;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
+import pu.fmi.modelrent.model.AiModel;
+import pu.fmi.modelrent.model.enums.ModelSize;
 
 public class ModelRepositoryAssertJTest {
 

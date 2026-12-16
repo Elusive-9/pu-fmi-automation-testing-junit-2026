@@ -2,6 +2,7 @@ package pu.fmi.modelrent.external;
 
 import java.math.BigDecimal;
 import java.util.Random;
+
 import pu.fmi.modelrent.model.Client;
 
 /**
@@ -13,11 +14,11 @@ import pu.fmi.modelrent.model.Client;
  * - около 1 от 10 плащания е отказано, без да можем да кажем кое (непредвидимо).
  */
 public class BillingService {
-
+	
   private static final long BANK_ROUND_TRIP_MILLIS = 1_500;
-
+  
   private final Random bank = new Random();
-
+  
   /**
    * Изтегля сумата от картата на клиента.
    *

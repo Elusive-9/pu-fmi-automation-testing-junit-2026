@@ -3,6 +3,7 @@ package pu.fmi.modelrent.service;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
+
 import pu.fmi.modelrent.exception.ModelRentException;
 import pu.fmi.modelrent.external.BillingService;
 import pu.fmi.modelrent.external.NotificationService;
@@ -103,7 +104,7 @@ public class JobService {
     if (job.getStatus() != JobStatus.RUNNING) {
       throw new ModelRentException("Job is not running");
     }
-
+    
     // EXT-02: първо парите. Ако банката откаже, нищо не променяме.
     if (billingService != null && job.getPrice().signum() > 0) {
       try {
