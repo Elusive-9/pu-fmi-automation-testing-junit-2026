@@ -1754,7 +1754,7 @@ void submitAndStart() throws Exception {
 
 - `jsonMapper` е полето с `@Autowired` от [13.4](#mockmvc-post).
 - `JsonPath.read(текст, "$.id")` (`com.jayway.jsonpath.JsonPath`, идва със `spring-boot-starter-test`) чете едно
-  поле от JSON текста. **id никога не се пише на твърдо**: днес е 1, утре друг тест подаде задача преди вашия и е 2.
+  поле от JSON текста. **id никога не се пише като число в теста**: днес е 1, утре друг тест подаде задача преди вашия и е 2.
 - `throws Exception`: `getContentAsString()` хвърля проверено изключение. В тест това е нормално.
 - За дълги сценарии се ползва **Given / When / Then** вместо Arrange / Act / Assert.
 
